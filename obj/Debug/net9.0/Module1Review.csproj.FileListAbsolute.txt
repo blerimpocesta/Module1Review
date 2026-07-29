@@ -1,0 +1,14 @@
+/Users/limi/Desktop/repos/Module1Review/Module1Review/bin/Debug/net9.0/Module1Review
+/Users/limi/Desktop/repos/Module1Review/Module1Review/bin/Debug/net9.0/Module1Review.deps.json
+/Users/limi/Desktop/repos/Module1Review/Module1Review/bin/Debug/net9.0/Module1Review.runtimeconfig.json
+/Users/limi/Desktop/repos/Module1Review/Module1Review/bin/Debug/net9.0/Module1Review.dll
+/Users/limi/Desktop/repos/Module1Review/Module1Review/bin/Debug/net9.0/Module1Review.pdb
+/Users/limi/Desktop/repos/Module1Review/Module1Review/obj/Debug/net9.0/Module1Review.GeneratedMSBuildEditorConfig.editorconfig
+/Users/limi/Desktop/repos/Module1Review/Module1Review/obj/Debug/net9.0/Module1Review.AssemblyInfoInputs.cache
+/Users/limi/Desktop/repos/Module1Review/Module1Review/obj/Debug/net9.0/Module1Review.AssemblyInfo.cs
+/Users/limi/Desktop/repos/Module1Review/Module1Review/obj/Debug/net9.0/Module1Review.csproj.CoreCompileInputs.cache
+/Users/limi/Desktop/repos/Module1Review/Module1Review/obj/Debug/net9.0/Module1Review.dll
+/Users/limi/Desktop/repos/Module1Review/Module1Review/obj/Debug/net9.0/refint/Module1Review.dll
+/Users/limi/Desktop/repos/Module1Review/Module1Review/obj/Debug/net9.0/Module1Review.pdb
+/Users/limi/Desktop/repos/Module1Review/Module1Review/obj/Debug/net9.0/Module1Review.genruntimeconfig.cache
+/Users/limi/Desktop/repos/Module1Review/Module1Review/obj/Debug/net9.0/ref/Module1Review.dll
